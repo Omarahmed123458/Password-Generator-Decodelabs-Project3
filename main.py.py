@@ -3,7 +3,7 @@ import string
 def get_passwordlength():
     while True:
         try: # Ensure valid inputs from the user 
-            password_length = int(input("Enter the length of the string: "))
+            password_length = int(input("Enter the length of the Password: "))
             if password_length<=0:
                 print("Please enter a positive number")
                 continue
